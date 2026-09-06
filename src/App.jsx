@@ -1,5 +1,6 @@
 import { lazy } from "react";
 import { Routes, Route } from "react-router-dom";
+import ScrollToTop from "./components/ScrollToTop";
 import RootLayout from "./layout/RootLayout";
 import LangRedirect from "./layout/LangRedirect";
 import ProtectedRoute from "./components/auth/ProtectedRoute";
@@ -52,6 +53,8 @@ const AdminCustomersPage = lazy(() => import("./pages/admin/AdminCustomersPage")
  */
 export default function App() {
   return (
+    <>
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<LangRedirect />} />
         <Route path="/:lang" element={<RootLayout />}>
@@ -128,5 +131,6 @@ export default function App() {
 
         <Route path="*" element={<LangRedirect />} />
       </Routes>
+    </>
   );
 }
