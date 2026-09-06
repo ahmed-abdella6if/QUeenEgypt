@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://queenegyptstore.example.com/en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/shop</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/shop" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/shop" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/shop" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/shop</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/shop" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/shop" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/shop" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/about-us</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/about-us" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/about-us" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/about-us" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/about-us</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/about-us" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/about-us" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/about-us" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/contact-us</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/contact-us" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/contact-us" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/contact-us" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/contact-us</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/contact-us" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/contact-us" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/contact-us" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/stainless</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/stainless" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/stainless" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/stainless" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/stainless</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/stainless" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/stainless" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/stainless" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/granite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/granite" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/granite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/granite" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/granite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/granite" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/granite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/granite" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/new-granite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/new-granite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/tefal</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/tefal" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/tefal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/tefal" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/tefal</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/tefal" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/tefal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/tefal" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/ceramic</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/ceramic" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/ceramic" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/ceramic" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/ceramic</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/ceramic" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/ceramic" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/ceramic" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/new-granite/pot-new-granite-28</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite/pot-new-granite-28" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite/pot-new-granite-28" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite/pot-new-granite-28" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/new-granite/pot-new-granite-28</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite/pot-new-granite-28" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite/pot-new-granite-28" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite/pot-new-granite-28" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/new-granite/tray-new-granite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite/tray-new-granite" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite/tray-new-granite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite/tray-new-granite" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/new-granite/tray-new-granite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite/tray-new-granite" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite/tray-new-granite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite/tray-new-granite" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/new-granite/milk-pot-new-granite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite/milk-pot-new-granite" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite/milk-pot-new-granite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite/milk-pot-new-granite" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/new-granite/milk-pot-new-granite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite/milk-pot-new-granite" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite/milk-pot-new-granite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite/milk-pot-new-granite" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/new-granite/egg-dish-new-granite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite/egg-dish-new-granite" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite/egg-dish-new-granite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite/egg-dish-new-granite" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/new-granite/egg-dish-new-granite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite/egg-dish-new-granite" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite/egg-dish-new-granite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite/egg-dish-new-granite" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/new-granite/grill-new-granite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite/grill-new-granite" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite/grill-new-granite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite/grill-new-granite" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/new-granite/grill-new-granite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite/grill-new-granite" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite/grill-new-granite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite/grill-new-granite" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/new-granite/casserole-new-granite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite/casserole-new-granite" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite/casserole-new-granite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite/casserole-new-granite" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/new-granite/casserole-new-granite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite/casserole-new-granite" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite/casserole-new-granite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite/casserole-new-granite" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/new-granite/tagine-new-granite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite/tagine-new-granite" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite/tagine-new-granite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite/tagine-new-granite" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/new-granite/tagine-new-granite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite/tagine-new-granite" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite/tagine-new-granite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite/tagine-new-granite" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/granite/white-queen-granite-set-10-piece</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/granite/white-queen-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/granite/white-queen-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/granite/white-queen-granite-set-10-piece" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/granite/white-queen-granite-set-10-piece</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/granite/white-queen-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/granite/white-queen-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/granite/white-queen-granite-set-10-piece" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/granite/pink-queen-granite-set-10-piece</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/granite/pink-queen-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/granite/pink-queen-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/granite/pink-queen-granite-set-10-piece" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/granite/pink-queen-granite-set-10-piece</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/granite/pink-queen-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/granite/pink-queen-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/granite/pink-queen-granite-set-10-piece" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/granite/copper-queen-granite-set-10-piece</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/granite/copper-queen-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/granite/copper-queen-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/granite/copper-queen-granite-set-10-piece" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/granite/copper-queen-granite-set-10-piece</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/granite/copper-queen-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/granite/copper-queen-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/granite/copper-queen-granite-set-10-piece" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/granite/brown-queen-granite-set-10-piece</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/granite/brown-queen-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/granite/brown-queen-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/granite/brown-queen-granite-set-10-piece" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/granite/brown-queen-granite-set-10-piece</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/granite/brown-queen-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/granite/brown-queen-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/granite/brown-queen-granite-set-10-piece" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/new-granite/deep-fry-pan-new-granite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite/deep-fry-pan-new-granite" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite/deep-fry-pan-new-granite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite/deep-fry-pan-new-granite" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/new-granite/deep-fry-pan-new-granite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite/deep-fry-pan-new-granite" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite/deep-fry-pan-new-granite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite/deep-fry-pan-new-granite" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/stainless/turkish-kettle</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/stainless/turkish-kettle" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/stainless/turkish-kettle" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/stainless/turkish-kettle" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/stainless/turkish-kettle</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/stainless/turkish-kettle" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/stainless/turkish-kettle" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/stainless/turkish-kettle" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/stainless/silver-turkish-kettle</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/stainless/silver-turkish-kettle" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/stainless/silver-turkish-kettle" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/stainless/silver-turkish-kettle" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/stainless/silver-turkish-kettle</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/stainless/silver-turkish-kettle" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/stainless/silver-turkish-kettle" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/stainless/silver-turkish-kettle" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/stainless/kank-pyramid-turkish</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/stainless/kank-pyramid-turkish" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/stainless/kank-pyramid-turkish" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/stainless/kank-pyramid-turkish" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/stainless/kank-pyramid-turkish</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/stainless/kank-pyramid-turkish" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/stainless/kank-pyramid-turkish" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/stainless/kank-pyramid-turkish" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/new-granite/frying-pan-new-granite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite/frying-pan-new-granite" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite/frying-pan-new-granite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite/frying-pan-new-granite" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/new-granite/frying-pan-new-granite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite/frying-pan-new-granite" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite/frying-pan-new-granite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite/frying-pan-new-granite" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/tefal/tefal-queen-set-9-piece-with-a-stainless-steel-lid</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/tefal/tefal-queen-set-9-piece-with-a-stainless-steel-lid" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/tefal/tefal-queen-set-9-piece-with-a-stainless-steel-lid" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/tefal/tefal-queen-set-9-piece-with-a-stainless-steel-lid" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/tefal/tefal-queen-set-9-piece-with-a-stainless-steel-lid</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/tefal/tefal-queen-set-9-piece-with-a-stainless-steel-lid" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/tefal/tefal-queen-set-9-piece-with-a-stainless-steel-lid" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/tefal/tefal-queen-set-9-piece-with-a-stainless-steel-lid" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/stainless/kank-bombay-stan</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/stainless/kank-bombay-stan" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/stainless/kank-bombay-stan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/stainless/kank-bombay-stan" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/stainless/kank-bombay-stan</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/stainless/kank-bombay-stan" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/stainless/kank-bombay-stan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/stainless/kank-bombay-stan" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/stainless/kank-bombay-plain</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/stainless/kank-bombay-plain" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/stainless/kank-bombay-plain" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/stainless/kank-bombay-plain" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/stainless/kank-bombay-plain</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/stainless/kank-bombay-plain" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/stainless/kank-bombay-plain" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/stainless/kank-bombay-plain" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/stainless/queen-premium-set-10-pieces</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/stainless/queen-premium-set-10-pieces" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/stainless/queen-premium-set-10-pieces" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/stainless/queen-premium-set-10-pieces" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/stainless/queen-premium-set-10-pieces</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/stainless/queen-premium-set-10-pieces" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/stainless/queen-premium-set-10-pieces" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/stainless/queen-premium-set-10-pieces" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/stainless/kank-stan-straight-turkish</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/stainless/kank-stan-straight-turkish" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/stainless/kank-stan-straight-turkish" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/stainless/kank-stan-straight-turkish" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/stainless/kank-stan-straight-turkish</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/stainless/kank-stan-straight-turkish" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/stainless/kank-stan-straight-turkish" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/stainless/kank-stan-straight-turkish" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/granite/mauve-queen-granite-set-10-piece</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/granite/mauve-queen-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/granite/mauve-queen-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/granite/mauve-queen-granite-set-10-piece" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/granite/mauve-queen-granite-set-10-piece</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/granite/mauve-queen-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/granite/mauve-queen-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/granite/mauve-queen-granite-set-10-piece" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/ceramic/ceramic-set-9-piece</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/ceramic/ceramic-set-9-piece" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/ceramic/ceramic-set-9-piece" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/ceramic/ceramic-set-9-piece" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/ceramic/ceramic-set-9-piece</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/ceramic/ceramic-set-9-piece" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/ceramic/ceramic-set-9-piece" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/ceramic/ceramic-set-9-piece" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/en/product/new-granite/new-granite-set-10-piece</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite/new-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite/new-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite/new-granite-set-10-piece" />
+  </url>
+  <url>
+    <loc>https://queenegyptstore.example.com/ar/product/new-granite/new-granite-set-10-piece</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://queenegyptstore.example.com/en/product/new-granite/new-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://queenegyptstore.example.com/ar/product/new-granite/new-granite-set-10-piece" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://queenegyptstore.example.com/en/product/new-granite/new-granite-set-10-piece" />
+  </url>
+</urlset>

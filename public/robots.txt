@@ -1,0 +1,22 @@
+User-agent: *
+Disallow: /en/account
+Disallow: /en/admin
+Disallow: /en/checkout
+Disallow: /en/cart
+Disallow: /en/order-success
+Disallow: /en/login
+Disallow: /en/register
+Disallow: /en/forgot-password
+Disallow: /en/reset-password
+Disallow: /ar/account
+Disallow: /ar/admin
+Disallow: /ar/checkout
+Disallow: /ar/cart
+Disallow: /ar/order-success
+Disallow: /ar/login
+Disallow: /ar/register
+Disallow: /ar/forgot-password
+Disallow: /ar/reset-password
+Allow: /
+
+Sitemap: https://queenegyptstore.example.com/sitemap.xml

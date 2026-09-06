@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+/*
+  Queen Egypt — Design Tokens
+  ---------------------------
+  Centralized brand tokens. Change values here to re-theme the whole app.
+  Color priority per brand brief: Light Blue (primary) > Black (ink) >
+  Dark Orange (accent) > Light Orange (accent-soft). Background is off-white,
+  never pure white, to keep the premium/warm feel.
+*/
+@theme {
+  /* Backgrounds & surfaces */
+  --color-bg: #faf9f6;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f2f0ea;
+
+  /* Brand — Light Blue (primary) */
+  --color-primary: #4f86a0;
+  --color-primary-light: #a9cbda;
+  --color-primary-dark: #33586a;
+
+  /* Ink (near-black, not pure #000 — softer on off-white) */
+  --color-ink: #1c1c1a;
+  --color-ink-soft: #45443f;
+  /* Darkened from the original #8a887f (3.4–3.6:1, failed WCAG AA) to
+     #756f64 (4.7–5.0:1 against --color-bg/--color-surface) — same warm-grey
+     hue, just deep enough to pass for normal-size text. */
+  --color-ink-muted: #756f64;
+
+  /* Accents — orange family, used sparingly (CTAs, badges, highlights) */
+  --color-accent: #b5622c;
+  --color-accent-soft: #e3a868;
+
+  /* Borders & dividers */
+  --color-border: #e7e3da;
+  --color-border-strong: #d3cec1;
+
+  /* Status */
+  --color-success: #4c7a5b;
+  --color-warning: #c88a2e;
+  --color-error: #b5433a;
+
+  /* Typography */
+  --font-display: "Playfair Display", "El Messiri", serif;
+  --font-body: "Inter", "IBM Plex Sans Arabic", sans-serif;
+
+  /* Radius scale — soft, not pill-shaped; premium cards stay near-square */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.625rem;
+
+  /* Shadows — used sparingly, never the generic soft grey card shadow */
+  --shadow-subtle: 0 1px 2px rgba(28, 28, 26, 0.04);
+  --shadow-lifted: 0 12px 32px -16px rgba(28, 28, 26, 0.18);
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Arabic gets its own display/body stack so both languages share one
+   identity without forcing a Latin font onto Arabic glyphs. */
+:root[dir="rtl"] {
+  --font-display: "El Messiri", "Playfair Display", serif;
+  --font-body: "IBM Plex Sans Arabic", "Inter", sans-serif;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    background: var(--color-bg);
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  /* Visible, on-brand focus ring for keyboard users — never remove outline
+     without replacing it. */
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--color-primary-light);
+    color: var(--color-ink);
+  }
+}
+
+/* Opacity + scale rather than translateX — avoids getting the slide
+   direction backwards between LTR/RTL and start/end-anchored drawers. */
+@keyframes qe-slide-in {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes qe-fade-down {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
