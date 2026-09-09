@@ -25,30 +25,13 @@ export default function AboutPage() {
             starts directly at "Who We Are". */}
         <h1 className="sr-only">{t("aboutPage.title")}</h1>
 
-        {/* One bigger logo runs beside the whole stack of sections (not
-            just the first) on wider screens — the text column is kept
-            narrow (not stretched to fill the row) so it wraps onto more
-            lines. Text is first in markup and plain `flex-row` (not
-            `-reverse`) is direction-aware on its own: that puts text at
-            the row's start — left in English, right in Arabic — with the
-            logo right after it, both packed together with one `gap`
-            between them, not spread apart with empty space on one side
-            (which `-reverse`'s own default packing caused here before).
-            Stacks on narrow screens, where a row this wide would cramp
-            everything. */}
-        <div className="flex flex-col gap-6 sm:flex-row sm:items-start sm:gap-10">
-          <div className="flex flex-col gap-10 sm:max-w-sm">
-            {sections.map((section) => (
-              <div key={section.title}>
-                <h2 className="text-lg text-[var(--color-ink)]">{section.title}</h2>
-                <p className="mt-3 leading-relaxed text-[var(--color-ink-muted)]">{section.body}</p>
-              </div>
-            ))}
-          </div>
-
-          <div className="w-full max-w-[220px] shrink-0 overflow-hidden rounded-[var(--radius-lg)] sm:w-56">
-            <img src="/mbg-logo.jpeg" alt="Moustafa El Banna Group (MBG)" className="w-full object-contain" />
-          </div>
+        <div className="flex flex-col gap-10">
+          {sections.map((section) => (
+            <div key={section.title}>
+              <h2 className="text-lg text-[var(--color-ink)]">{section.title}</h2>
+              <p className="mt-3 leading-relaxed text-[var(--color-ink-muted)]">{section.body}</p>
+            </div>
+          ))}
         </div>
       </Container>
     </div>
