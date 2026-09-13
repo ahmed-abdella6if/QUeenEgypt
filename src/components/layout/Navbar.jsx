@@ -51,7 +51,7 @@ export default function Navbar() {
       >
         <Container className="flex items-center justify-between gap-6 py-4">
           <Link to={localizedPath("/")} className="shrink-0">
-            <img src="/logo.png" alt={t("brand.name")} className="h-10 w-auto object-contain sm:h-12" />
+            <img src="/logo.png" alt={t("brand.name")} className="h-14 w-auto object-contain sm:h-16" />
           </Link>
 
           <nav className="hidden items-center gap-8 lg:flex">
