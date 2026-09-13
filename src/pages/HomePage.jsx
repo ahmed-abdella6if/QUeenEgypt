@@ -27,7 +27,7 @@ export default function HomePage() {
       "@type": "Organization",
       name: t("brand.name"),
       url: window.location.origin,
-      logo: `${window.location.origin}/logo.jpg`,
+      logo: `${window.location.origin}/logo.png`,
       ...(realSocialLinks.length ? { sameAs: realSocialLinks } : {}),
     },
   });
